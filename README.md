@@ -11,13 +11,13 @@ Back up any existing config first, then clone to the config path.
 Linux / macOS:
 
 ```sh
-git clone https://github.com/jalcan-dev/nvim.git ~/.config/nvim
+git clone https://github.com/jalcan-dev/nvim-config.git ~/.config/nvim
 ```
 
 Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/jalcan-dev/nvim.git $env:LOCALAPPDATA\nvim
+git clone https://github.com/jalcan-dev/nvim-config.git $env:LOCALAPPDATA\nvim
 ```
 
 On Windows, run `git config --global core.longpaths true` once before the first launch (some plugins contain long filenames).
